@@ -29,7 +29,15 @@ void loop() {
         g = map(potValue, halfValue, 4095, 255, 0);
         b = map(potValue, halfValue, 4095, 0, 255);
     }
-
+    Serial.print("Pot: ");
+    Serial.print(potValue);
+    Serial.print("  R: ");
+    Serial.print(r);
+    Serial.print(" G: ");
+    Serial.print(g);
+    Serial.print(" B: ");
+    Serial.println(b);
+    
     analogWrite(RED_PIN, r);
     analogWrite(GREEN_PIN, g);
     analogWrite(BLUE_PIN, b);
