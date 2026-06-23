@@ -15,6 +15,7 @@ void setup() {
 
 void loop() {
     int potValue = analogRead(POT_PIN); // 0-4095
+    potValue = 4095 - potValue;
     int r, g, b;
     const int halfValue = 2048;
 
